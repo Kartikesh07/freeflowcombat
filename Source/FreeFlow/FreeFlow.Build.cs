@@ -25,19 +25,20 @@ public class FreeFlow : ModuleRules
 
 		PublicIncludePaths.AddRange(new string[] {
 			"FreeFlow",
-			"FreeFlow/Variant_Platforming",
-			"FreeFlow/Variant_Platforming/Animation",
-			"FreeFlow/Variant_Combat",
-			"FreeFlow/Variant_Combat/AI",
-			"FreeFlow/Variant_Combat/Animation",
-			"FreeFlow/Variant_Combat/Gameplay",
-			"FreeFlow/Variant_Combat/Interfaces",
-			"FreeFlow/Variant_Combat/UI",
-			"FreeFlow/Variant_SideScrolling",
-			"FreeFlow/Variant_SideScrolling/AI",
-			"FreeFlow/Variant_SideScrolling/Gameplay",
-			"FreeFlow/Variant_SideScrolling/Interfaces",
-			"FreeFlow/Variant_SideScrolling/UI"
+			"FreeFlow/ThirdPersonTemplate",
+			"FreeFlow/ThirdPersonTemplate/Variant_Platforming",
+			"FreeFlow/ThirdPersonTemplate/Variant_Platforming/Animation",
+			"FreeFlow/ThirdPersonTemplate/Variant_Combat",
+			"FreeFlow/ThirdPersonTemplate/Variant_Combat/AI",
+			"FreeFlow/ThirdPersonTemplate/Variant_Combat/Animation",
+			"FreeFlow/ThirdPersonTemplate/Variant_Combat/Gameplay",
+			"FreeFlow/ThirdPersonTemplate/Variant_Combat/Interfaces",
+			"FreeFlow/ThirdPersonTemplate/Variant_Combat/UI",
+			"FreeFlow/ThirdPersonTemplate/Variant_SideScrolling",
+			"FreeFlow/ThirdPersonTemplate/Variant_SideScrolling/AI",
+			"FreeFlow/ThirdPersonTemplate/Variant_SideScrolling/Gameplay",
+			"FreeFlow/ThirdPersonTemplate/Variant_SideScrolling/Interfaces",
+			"FreeFlow/ThirdPersonTemplate/Variant_SideScrolling/UI"
 		});
 
 		// Uncomment if you are using Slate UI
